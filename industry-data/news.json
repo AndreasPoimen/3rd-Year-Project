@@ -1,26 +1,26 @@
 {
-  "checkedAt": "2026-12-02T04:54:26.366056+00:00",
+  "checkedAt": "2026-12-03T09:21:13.503383+00:00",
   "sources": [
     {
       "name": "NASA",
       "url": "https://www.nasa.gov/feed/",
       "ok": true,
-      "matched": 1,
-      "checkedAt": "2026-12-02T04:54:26.366056+00:00"
+      "matched": 0,
+      "checkedAt": "2026-12-03T09:21:13.503383+00:00"
     },
     {
       "name": "ESA space news",
       "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
       "ok": false,
-      "error": "The read operation timed out",
-      "checkedAt": "2026-12-02T04:54:26.366056+00:00"
+      "error": "HTTP Error 404: Not Found",
+      "checkedAt": "2026-12-03T09:21:13.503383+00:00"
     },
     {
       "name": "ESA engineering",
       "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Engineering_Technology",
       "ok": false,
-      "error": "HTTP Error 503: first byte timeout",
-      "checkedAt": "2026-12-02T04:54:26.366056+00:00"
+      "error": "HTTP Error 404: Not Found",
+      "checkedAt": "2026-12-03T09:21:13.503383+00:00"
     }
   ],
   "items": [
